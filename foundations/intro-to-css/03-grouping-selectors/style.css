@@ -1,1 +1,15 @@
-/* Add CSS Styling */
+#click1 {
+  background-color: black;
+  color: white;
+  
+}
+
+#click2 {
+  background-color: yellow;
+  
+}
+
+button {
+  font-size: 28px;
+  font-family: helvetica, times-new-roman, sans-serif;
+}
